@@ -13,7 +13,7 @@
     "@formatjs/intl-localematcher": "^0.10.4",
     "@tailwindcss/postcss": "^4.3.5",
     "negotiator": "^1.1.0",
-    "next": "^16.5.1",
+    "next": "^16.5.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sharp": "^0.35.6",
@@ -28,7 +28,7 @@
     "eslint": "^10",
     "eslint-config-next": "^16",
     "postcss": "^8",
-    "prettier": "^3.10.2",
+    "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
